@@ -104,7 +104,7 @@ export default function ChristmasIDE() {
       <div className="absolute inset-0 opacity-5 pointer-events-none overflow-hidden select-none z-0">
         {Array.from({ length: 20 }).map((_, i) => (
           <div key={i} className="whitespace-nowrap text-xs" style={{ transform: `translateX(${Math.random() * 100}px)` }}>
-            {`0101010101 010101 function xmas() { return "joy"; } 01010101`}
+            {`0101010101 010101 function xmas() { return "Jikey"; } 01010101`}
           </div>
         ))}
       </div>
@@ -160,7 +160,7 @@ export default function ChristmasIDE() {
 
             <div className="mt-8 flex flex-col items-center justify-center h-full gap-6">
               <div className="w-full text-left text-sm opacity-60 mb-2 font-mono">
-                <span className={THEME.keyword}>import</span> <span className={THEME.text}>{`{ Joy, Love }`}</span> <span className={THEME.keyword}>from</span> <span className={THEME.string}>"life/2024"</span>;
+                <span className={THEME.keyword}>import</span> <span className={THEME.text}>{`{ Jikey, Love }`}</span> <span className={THEME.keyword}>from</span> <span className={THEME.string}>"life/2025"</span>;
               </div>
 
               <div className="flex flex-col items-center select-none transform hover:scale-105 transition-transform duration-500 cursor-cell">
